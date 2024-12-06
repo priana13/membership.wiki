@@ -19,6 +19,7 @@
 *  -date
 *  -price
 *  -qty
+*  -unique_code
 *  -payment
 *  -total_price
 *  -attachment
