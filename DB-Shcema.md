@@ -5,7 +5,7 @@
 *  -price -> integer
 *  -month_qty -> integer
 
-## mbs_memberships
+## mbs_subscriptions
 *  -id
 *  -mbs_package_id
 *  -user_id
